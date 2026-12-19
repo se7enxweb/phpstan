@@ -56,5 +56,7 @@
     },
     "replace": {
         "ibexa/phpstan": "self.version"
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
