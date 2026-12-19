@@ -1,5 +1,5 @@
 {
-    "name": "ibexa/phpstan",
+    "name": "se7enxweb/phpstan",
     "license": "proprietary",
     "type": "ibexa-bundle",
     "keywords": [
@@ -7,17 +7,17 @@
     ],
     "require": {
         "php": ">=8.5",
-        "ibexa/core": "~6.0.x-dev || ^6.0",
-        "ibexa/doctrine-schema": "~6.0.x-dev || ^6.0",
-        "phpstan/phpstan-strict-rules": "^2"
+        "phpstan/phpstan-strict-rules": "^2",
+        "se7enxweb/doctrine-schema": "^6.0.0.1",
+        "se7enxweb/exponential-platform-dxp-core": "^6.0.0.2"
     },
     "require-dev": {
         "ibexa/code-style": "~2.3.1",
-        "ibexa/doctrine-migrations": "~6.0.x-dev",
         "phpstan/phpstan": "^2",
         "phpstan/phpstan-phpunit": "^2",
         "phpstan/phpstan-symfony": "^2",
-        "phpunit/phpunit": "^11.5"
+        "phpunit/phpunit": "^11.5",
+        "se7enxweb/doctrine-migrations": "^6.0.0.1"
     },
     "autoload": {
         "psr-4": {
@@ -54,5 +54,8 @@
                 "extension.neon"
             ]
         }
+    },
+    "replace": {
+        "ibexa/phpstan": "self.version"
     }
 }
